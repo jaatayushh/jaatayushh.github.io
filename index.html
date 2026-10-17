@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>AYUSH GULIA - PROFILE</title>
+  <title>AYUSH GULIA | PROFILE</title>
   <style>
 :root {
   --yellow: #CCFF00;
@@ -829,6 +829,10 @@ body {
   --proj-accent: #ccff00;
   --proj-accent-rgb: 204, 255, 0;
 }
+.palette-purple {
+  --proj-accent: #b026ff;
+  --proj-accent-rgb: 176, 38, 255;
+}
 
 .proj-title {
   font-family: var(--font-bebas);
@@ -905,6 +909,19 @@ body {
   color: var(--proj-accent, var(--cyan));
   transform: translateY(-2px);
 }
+.proj-btn.star-btn {
+  background: rgba(204, 255, 0, 0.08);
+  color: var(--yellow);
+  border: 1px solid rgba(204, 255, 0, 0.35);
+  flex: 0 0 auto;
+  padding: 11px 14px;
+}
+.proj-btn.star-btn:hover {
+  background: var(--yellow);
+  color: #000;
+  box-shadow: 0 0 15px rgba(204, 255, 0, 0.5);
+  transform: translateY(-2px);
+}
 
 </style>
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -940,7 +957,7 @@ body {
     <div class="verify-center">
       <div class="verify-titles">
         <h1 class="glitch-title" data-text="ACCESS">ACCESS</h1>
-        <p class="subtitle">CLASSIFIED FILE — IDENTITY REQUIRED</p>
+        <p class="subtitle">CLASSIFIED FILE // IDENTITY REQUIRED</p>
       </div>
       
       <div class="fingerprint-wrapper">
@@ -1024,15 +1041,14 @@ body {
           <div class="d-field"><span class="d-label">RELIGION</span><span class="d-val">HINDU(JAAT)</span></div>
           <div class="d-field"><span class="d-label">MINDSET</span><span class="d-val highlight glow" style="white-space:nowrap;">BELIEVE IN YOURSELF 🫶🏼</span></div>
           <div class="d-field"><span class="d-label">HEIGHT</span><span class="d-val">5.7 (170cm)</span></div>
-          <div class="d-field"><span class="d-label">RELATIONSHIP</span><span class="d-val highlight">SINGLE 💫</span></div>
           <div class="d-field"><span class="d-label">STATUS</span><span class="d-val">STUDENT</span></div>
         </div>
         
         <div class="neon-divider"></div>
         
         <div class="quote-card">
-          <p>"I like people who are genuine, friendly, useful and completely real. As for the rest — we can spot two-faced people in a single glance. Come sit for tea sometime and we'll talk."</p>
-          <div class="signature">- Ayush Gulia</div>
+          <p>"I like people who are genuine, friendly, useful and completely real. As for the rest, we can spot two faced people in a single glance. Come sit for tea sometime and we'll talk."</p>
+          <div class="signature">Ayush Gulia</div>
           <div class="sub-sig">AUTHORIZED SUBJECT</div>
         </div>
 
@@ -1046,7 +1062,7 @@ body {
         <div class="browser-bar">
           <div class="url-pill">OUT OF YOUR LEAGUE</div>
         </div>
-        <div class="blinking-tag">// SUBJECT PROFILE — CLASSIFIED LOG</div>
+        <div class="blinking-tag">// SUBJECT PROFILE // CLASSIFIED LOG</div>
         <h1 class="giant-glitch p2" data-text="ABOUT / ME.">ABOUT / <span class="highlight-text">ME.</span></h1>
         <div class="gradient-rule"></div>
         <!-- Add strong spacing and clear modern borders for bio stuff -->
@@ -1054,11 +1070,11 @@ body {
         <div class="bio-blocks" style="font-size: 18px; font-family: var(--font-space); margin-top:30px;">
           <div class="bio-block" style="padding: 30px; border:2px solid var(--yellow); margin-bottom: 20px; background: rgba(5,5,8,0.8);">
             <div class="bio-title" style="font-size: 13px; color: var(--cyan); letter-spacing: 2px;">// IDENTITY_CORE</div>
-            <p style="font-size: 18px; line-height: 1.6; color: #fff; margin-top: 15px; font-family: var(--font-barlow);">The name is Ayush. Not your average guy — someone you'd actually want to know. Born curious, wired differently, and built to figure things out. Whether it's tech, life, or just a random conversation at midnight — I show up interesting.</p>
+            <p style="font-size: 18px; line-height: 1.6; color: #fff; margin-top: 15px; font-family: var(--font-barlow);">The name is Ayush. Not your average guy, someone you'd actually want to know. Born curious, wired differently, and built to figure things out. Whether it's tech, life, or just a random conversation at midnight, I show up interesting.</p>
           </div>
           <div class="bio-block" style="padding: 30px; border:2px solid var(--yellow); margin-bottom: 20px; background: rgba(5,5,8,0.8);">
             <div class="bio-title" style="font-size: 13px; color: var(--cyan); letter-spacing: 2px;">// HOBBY_MATRIX</div>
-            <p style="font-size: 18px; line-height: 1.6; color: #fff; margin-top: 15px; font-family: var(--font-barlow);">My hobby? Anything interesting. That's not a lazy answer — that's the most honest one. If it sparks something in the mind, if it's got challenge or chaos or creativity — I'm already in. Boredom is the only thing I genuinely avoid.</p>
+            <p style="font-size: 18px; line-height: 1.6; color: #fff; margin-top: 15px; font-family: var(--font-barlow);">My hobby? Anything interesting. That's not a lazy answer, that's the most honest one. If it sparks something in the mind, if it's got challenge or chaos or creativity, I'm already in. Boredom is the only thing I genuinely avoid.</p>
           </div>
           <div class="bio-block" style="padding: 30px; border:2px solid var(--yellow); margin-bottom: 20px; background: rgba(5,5,8,0.8);">
             <div class="bio-title" style="font-size: 13px; color: var(--cyan); letter-spacing: 2px;">// PERSONALITY_SCAN</div>
@@ -1096,91 +1112,44 @@ body {
         
         <div class="manifesto-card slide-up mt-8">
           <div class="m-label">OPERATING SYSTEM</div>
-          <div class="m-text">BUILT DIFFERENT. WIRED TO FIGURE THINGS OUT. NOT FOR EVERYONE — BUT FOR THE RIGHT ONES, ABSOLUTELY WORTH IT.</div>
+          <div class="m-text">BUILT DIFFERENT. WIRED TO FIGURE THINGS OUT. NOT FOR EVERYONE, BUT FOR THE RIGHT ONES, ABSOLUTELY WORTH IT.</div>
         </div>
 
         <div class="learn-text mt-10" style="text-align: center; margin-bottom: 2rem;">NEVER STOP LEARNING. NEVER STOP <span class="y-txt">GROWING.</span></div>
       </div>
     </section>
 
-    <!-- Page 3 - Likes -->
+    <!-- Page 3 - Dislikes -->
     <section class="page" id="page-3">
-      <div class="container pb-for-nav">
-        <div class="browser-bar"><div class="url-pill">LIKES.EXE</div></div>
-        <div class="flex-heading">
-          <h1 class="header-wht">LIKES</h1>
-          <div class="stamp-verified-y">VERIFIED</div>
-        </div>
-        
-        <div class="dark-block">
-          <div class="badge-y mb-4">📱 MOBILE GAMER</div>
-          <div class="mono-label">CURRENT BATTLEGROUNDS:</div>
-          <ul class="bullet-list game-list" style="margin-top: 15px;">
-            <li>FREE FIRE</li>
-            <li>BGMI</li>
-            <li>CLASH OF CLANS</li>
-            <li>SUBWAY SURFERS (Legend)</li>
-          </ul>
-        </div>
-        
-        <div class="dark-block mt-8">
-          <div class="flex-row mb-4">
-            <h2 class="bd-title mb-0" style="color:var(--yellow); font-family:var(--font-bebas); font-size: 32px; letter-spacing: 2px;">ANIME WATCHLIST</h2>
-          </div>
-          <ul class="bullet-list anime-list" style="margin-top: 15px;">
-            <li class="anime-fav" style="color: var(--red); font-weight: bold; list-style-type: disc;">NARUTO <span style="font-size: 11px; border: 1px solid var(--red); padding: 2px 6px; margin-left:10px; border-radius:3px;">FAVORITE</span></li>
-            <li>ONE PIECE</li>
-            <li>ATTACK ON TITAN</li>
-            <li>DEATH NOTE</li>
-            <li>TOKYO GHOUL</li>
-            <li>DEMON SLAYER</li>
-            <li>VINLAND SAGA</li>
-          </ul>
-        </div>
-        
-        <div class="cricket-banner banner-sport mt-10" style="background: var(--cyan); color: #000; text-align: center; font-family: var(--font-bebas); font-size: 30px; padding: 25px; font-weight: bold; margin-top: 40px; box-shadow: 0 5px 15px rgba(0,255,255,0.2);">
-          🏏 CRICKET — MY FAVORITE SPORT
-        </div>
-        
-        <div class="cyber-divider mt-10 mb-8">
-          <div class="cd-line"></div><div class="cd-lbl">[SECTION_END]</div><div class="cd-line"></div>
-        </div>
-
-        <div class="learn-text mt-10" style="text-align: center; margin-bottom: 2rem;">NEVER STOP LEARNING. NEVER STOP <span class="y-txt">GROWING.</span></div>
-      </div>
-    </section>
-
-    <!-- Page 4 - Dislikes -->
-    <section class="page" id="page-4">
       <div class="container pb-for-nav">
         <div class="stamp-rebooted">REBOOTED</div>
         <h1 class="header-yellow">DISLIKES</h1>
-        <div class="red-ticker mt-8" id="ticker-4"><div class="ticker-content" style="color:var(--red);">FAKE PEOPLE ✦ TWO-FACED ✦ OVER-TALKERS ✦ SHOW-OFFS ✦ CLOUT CHASERS ✦ FAKE PEOPLE ✦ </div></div>
+        <div class="red-ticker mt-8" id="ticker-3"><div class="ticker-content" style="color:var(--red);">FAKE PEOPLE ✦ TWO FACED ✦ OVER TALKERS ✦ SHOW OFFS ✦ CLOUT CHASERS ✦ FAKE PEOPLE ✦ </div></div>
         
         <div class="dislike-card-modern mt-10" style="border: 3px solid var(--red); background: rgba(50,0,0,0.6); padding: 35px; box-shadow: 0 0 15px rgba(255,0,0,0.1);">
           <div class="dl-lbl" style="font-family: var(--font-space); font-size: 14px; font-weight: bold; color: var(--red); margin-bottom: 5px;">TARGET_01</div>
           <h2 class="dl-title" style="font-family: var(--font-bebas); font-size: 45px; color: #fff; margin-bottom: 20px; line-height: 1; text-transform: uppercase;">"FAKE PEOPLE"</h2>
-          <p class="dl-text" style="font-family: var(--font-space); font-size: 18px; color: #ddd; border-left: 4px solid var(--red); padding-left: 20px;">IF YOUR PERSONALITY CHANGES BASED ON WHO'S WATCHING — YOU'RE NOT A PERSON. YOU'RE A PERFORMANCE. I SEE THROUGH IT IMMEDIATELY.</p>
+          <p class="dl-text" style="font-family: var(--font-space); font-size: 18px; color: #ddd; border-left: 4px solid var(--red); padding-left: 20px;">IF YOUR PERSONALITY CHANGES BASED ON WHO'S WATCHING, YOU'RE NOT A PERSON. YOU'RE A PERFORMANCE. I SEE THROUGH IT IMMEDIATELY.</p>
         </div>
         
         <div class="obs-card-modern mt-8" style="border: 3px solid var(--yellow); background: rgba(204,255,0,0.05); padding: 35px;">
           <div class="obs-lbl" style="font-family: var(--font-space); font-size: 14px; font-weight: bold; color: var(--yellow); margin-bottom: 5px;">TARGET_02</div>
-          <h2 class="obs-title" style="font-family: var(--font-bebas); font-size: 45px; color: var(--yellow); margin-bottom: 20px; line-height: 1;">OVER-TALKERS</h2>
+          <h2 class="obs-title" style="font-family: var(--font-bebas); font-size: 45px; color: var(--yellow); margin-bottom: 20px; line-height: 1;">OVER TALKERS</h2>
           <blockquote class="obs-quote" style="font-family: var(--font-space); font-size: 18px; color: #fff; border-left: 4px solid var(--yellow); padding-left: 20px; font-style: italic;">"The ones who talk the most usually say the least. I respect silence. I respect people who speak when they have something real to say. Empty noise is exhausting."</blockquote>
         </div>
         
         <div class="error-card-modern mt-8" style="border: 3px dashed var(--red); background: #111; padding: 35px;">
           <div class="err-lbl" style="font-family: var(--font-space); font-size: 14px; font-weight: bold; color: var(--red); margin-bottom: 5px;">TARGET_03</div>
           <h2 class="err-title" style="font-family: var(--font-bebas); font-size: 45px; color: #fff; margin-bottom: 20px; line-height: 1;">CLOUT CHASERS</h2>
-          <div class="err-quote" style="font-family: var(--font-space); font-size: 18px; color: var(--red); font-weight: bold;">IF YOU NEED EVERYONE TO KNOW HOW COOL YOU ARE — YOU PROBABLY AREN'T. REAL ONES DON'T ANNOUNCE THEMSELVES.</div>
+          <div class="err-quote" style="font-family: var(--font-space); font-size: 18px; color: var(--red); font-weight: bold;">IF YOU NEED EVERYONE TO KNOW HOW COOL YOU ARE, YOU PROBABLY AREN'T. REAL ONES DON'T ANNOUNCE THEMSELVES.</div>
         </div>
 
         <div class="learn-text mt-10" style="text-align: center; margin-bottom: 2rem;">NEVER STOP LEARNING. NEVER STOP <span class="y-txt">GROWING.</span></div>
       </div>
     </section>
 
-    <!-- Page 5 - Thoughts -->
-    <section class="page" id="page-5">
+    <!-- Page 4 - Thoughts -->
+    <section class="page" id="page-4">
       <div class="container pb-for-nav">
         <h1 class="header-wht">THOUGHTS</h1>
         <div class="sub-mono-y">// RAW UNFILTERED OUTPUT</div>
@@ -1193,11 +1162,11 @@ body {
         
         <div class="honesty-card mt-8" style="padding:40px; background:rgba(204,255,0,0.1); border-left:4px solid var(--yellow);">
           <div class="h-float">[RAW_SIGNAL]</div>
-          <p style="font-size: 20px; font-family: var(--font-barlow); font-style: italic; line-height: 1.6;">"I don't chase people. I don't beg for attention. If I'm in your life, it's because I chose to be. And when I choose — I'm all in."</p>
+          <p style="font-size: 20px; font-family: var(--font-barlow); font-style: italic; line-height: 1.6;">"I don't chase people. I don't beg for attention. If I'm in your life, it's because I chose to be. And when I choose, I'm all in."</p>
         </div>
         
         <div class="loyalty-card mt-8" style="border:2px dashed var(--red); padding:30px; position:relative;">
-          <p style="font-size: 22px; font-weight:bold; font-family:var(--font-space); color:#fff; text-transform:uppercase;">PEOPLE COME AND GO. BUT THE ONES WHO STAY WHEN IT'S HARD — THOSE ARE YOUR PEOPLE. HOLD THEM TIGHT.</p>
+          <p style="font-size: 22px; font-weight:bold; font-family:var(--font-space); color:#fff; text-transform:uppercase;">PEOPLE COME AND GO. BUT THE ONES WHO STAY WHEN IT'S HARD, THOSE ARE YOUR PEOPLE. HOLD THEM TIGHT.</p>
           <div class="l-bottom">
             <span class="l-badge" style="font-size: 24px; color:var(--red); border:none; margin-top:20px; display:inline-block;">♥️</span>
           </div>
@@ -1207,8 +1176,8 @@ body {
       </div>
     </section>
 
-    <!-- Page 6 - Quotes -->
-    <section class="page" id="page-6">
+    <!-- Page 5 - Quotes -->
+    <section class="page" id="page-5">
       <div class="container pb-for-nav">
         
         <h1 class="header-wht">WORDS</h1>
@@ -1227,72 +1196,44 @@ body {
           <div class="bq-card" style="margin-bottom: 25px; padding: 20px; border-left: 3px solid #ccc; background: rgba(5,5,8,0.7);">
             <p style="font-size: 20px; font-family: var(--font-space); font-weight: bold; color: #fff;">"RESPECT IS EARNED, HONESTY IS APPRECIATED, TRUST IS GAINED, LOYALTY IS RETURNED."</p>
           </div>
-          </div>
-
-          <div class="learn-text mt-10" style="text-align: center; margin-bottom: 2rem;">NEVER STOP LEARNING. NEVER STOP <span class="y-txt">GROWING.</span></div>
-      </div>
-    </section>
-
-    <!-- Page 7 - Final Verdict -->
-    <section class="page" id="page-7">
-      <div class="container pb-for-nav pt-8 pb-16">
-        <h1 class="header-grad-yc" style="font-size: 50px;">FINAL VERDICT</h1>
-        <div class="sub-mono-yi mb-10">// CASE CLOSED — SUBJECT ANALYSIS COMPLETE</div>
-        
-        <div class="center-seal-wrapper">
-          <div class="seal-outer-ring"></div>
-          <div class="center-seal">
-            <div class="seal-t1">VERIFIED</div>
-            <div class="seal-t2">SUBJECT: AUTHENTIC</div>
-            <div class="seal-t3">CASE: HR-06-2026</div>
-          </div>
-        </div>
-        
-        <div class="fv-grid mt-12">
-          <div class="fv-card"><span class="fv-l">THREAT LEVEL</span><span class="fv-v" style="font-size: 16px;">INTELLECTUALLY DANGEROUS</span></div>
-          <div class="fv-card"><span class="fv-l">COMPATIBILITY</span><span class="fv-v" style="font-size: 16px;">HIGH — IF YOU'RE REAL. ZERO — IF YOU'RE NOT.</span></div>
-          <div class="fv-card"><span class="fv-l">RECOMMENDED ACTION</span><span class="fv-v" style="font-size: 16px;">APPROACH WITH GENUINE ENERGY OR DON'T APPROACH AT ALL.</span></div>
-          <div class="fv-card"><span class="fv-l">FINAL CLASSIFICATION</span><span class="fv-v" style="font-size: 16px;">THE RARE KIND. UNFILTERED. WORTH KNOWING.</span></div>
-        </div>
-        
-        <div class="ending-block mt-12">
-          <h2 class="eb-title">CASE CLOSED.</h2>
-          <div class="eb-sub">FILE: HR-06-2026 &bull; SUBJECT: AYUSH GULIA &bull; STATUS: VERY MUCH ALIVE AND INTERESTING &bull; END OF DOSSIER</div>
         </div>
 
         <div class="learn-text mt-10" style="text-align: center; margin-bottom: 2rem;">NEVER STOP LEARNING. NEVER STOP <span class="y-txt">GROWING.</span></div>
       </div>
     </section>
 
-    <!-- Page 8 - GitHub Projects (Last-Second Page) -->
-    <section class="page" id="page-8">
+    <!-- Page 6 - GitHub Projects -->
+    <section class="page" id="page-6">
       <div class="container pb-for-nav pt-8 pb-16">
         <div class="browser-bar">
           <div class="url-pill">GITHUB.COM/JAATAYUSHH</div>
           <div class="dots"><span></span><span></span><span></span></div>
         </div>
 
-        <div class="blinking-tag">// CLASSIFIED CODE ARCHIVE — DECLASSIFIED BUILDS</div>
+        <div class="blinking-tag">// CLASSIFIED CODE ARCHIVE // DECLASSIFIED BUILDS</div>
         <h1 class="giant-glitch p2" data-text="MY / PROJECTS.">MY / <span class="highlight-text">PROJECTS.</span></h1>
         <div class="gradient-rule"></div>
 
         <!-- GitHub Profile Banner -->
         <div class="gh-profile-banner mt-6">
           <div class="gh-avatar-wrap">
-            <img src="https://avatars.githubusercontent.com/u/281972867?v=4" alt="Ayush Gulia (@jaatayushh)" class="gh-avatar" />
+            <img id="gh-avatar" src="https://avatars.githubusercontent.com/u/281972867?v=4" alt="Ayush Gulia (@jaatayushh)" class="gh-avatar" />
             <div class="gh-avatar-status"></div>
           </div>
           <div class="gh-meta">
             <div class="gh-user-row">
-              <span class="gh-name">AYUSH GULIA</span>
+              <span class="gh-name" id="gh-user-name">AYUSH GULIA</span>
               <span class="gh-badge">@jaatayushh</span>
             </div>
+            <div class="gh-bio" id="gh-user-bio" style="font-family: var(--font-barlow); font-size: 13px; color: #aaa; margin: 4px 0 8px;">Building apps people actually use ⚡ | Creator of AyushMuzic &amp; AyushFlix | Kotlin Multiplatform</div>
             <div class="gh-stats-row">
-              <span class="gh-stat-item"><strong id="gh-repo-count">4</strong> REPOSITORIES</span>
+              <span class="gh-stat-item"><strong id="gh-repo-count">5</strong> REPOSITORIES</span>
               <span class="gh-dot">•</span>
-              <span class="gh-stat-item">STATUS: <span class="status-live">ONLINE / ACTIVE</span></span>
+              <span class="gh-stat-item"><strong id="gh-total-stars">12</strong> TOTAL STARS</span>
               <span class="gh-dot">•</span>
-              <span class="gh-stat-item">DEV: FULL STACK &amp; AUTOMATION</span>
+              <span class="gh-stat-item"><strong id="gh-followers-count">2</strong> FOLLOWERS</span>
+              <span class="gh-dot">•</span>
+              <span class="gh-stat-item">STATUS: <span class="status-live">● REAL TIME GITHUB SYNC</span></span>
             </div>
           </div>
           <a href="https://github.com/jaatayushh" target="_blank" rel="noopener noreferrer" class="gh-follow-btn">
@@ -1303,115 +1244,131 @@ body {
           </a>
         </div>
 
-        <!-- Projects Grid -->
+        <!-- Projects Grid (Real-time GitHub Synced) -->
         <div class="projects-grid mt-8" id="github-projects-container">
           
-          <!-- Card 1: AYUSHFLIX (Palette: Red) -->
+          <!-- Card 1: AYUSHFLIX -->
           <div class="proj-card palette-red">
             <div class="proj-card-top">
-              <div class="proj-index">// BUILD_01 &bull; CINEMA</div>
-              <span class="proj-pill">● AI STUDIO</span>
+              <div class="proj-index">// REPO_01 &bull; KOTLIN</div>
+              <span class="proj-pill online">&bull; GITHUB SYNC</span>
             </div>
             <h3 class="proj-title">AYUSHFLIX</h3>
-            <p class="proj-desc">Unlimited movies, series, and streaming web portal with modern cyber UI, instant playback, and curated entertainment catalogs.</p>
+            <p class="proj-desc">Free and open source ad free streaming for Android and Android TV with default Hindi dubs and 1080p FHD playback.</p>
             <div class="proj-tags">
-              <span class="proj-tag">STREAMING</span>
-              <span class="proj-tag">MOVIES &amp; SHOWS</span>
-              <span class="proj-tag">AI STUDIO</span>
-              <span class="proj-tag">WEB APP</span>
+              <span class="proj-tag">KOTLIN</span>
+              <span class="proj-tag">★ 8 STARS</span>
+              <span class="proj-tag">⑂ 2 FORKS</span>
+              <span class="proj-tag">SYNCED: OCT 16, 2026</span>
             </div>
             <div class="proj-buttons">
-              <a href="https://ayushflix.ai.studio" target="_blank" rel="noopener noreferrer" class="proj-btn accent-btn">
-                <span>LAUNCH AYUSHFLIX</span>
+              <a href="https://jaatayushh.onrender.com/flix" target="_blank" rel="noopener noreferrer" class="proj-btn accent-btn">
+                <span>LAUNCH APP</span>
                 <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
               </a>
-            </div>
-          </div>
-
-          <!-- Card 2: SPOTIFYMINE (Palette: Green) -->
-          <div class="proj-card palette-green">
-            <div class="proj-card-top">
-              <div class="proj-index">// BUILD_02 &bull; AUDIO</div>
-              <span class="proj-pill">● AD-FREE PLAYER</span>
-            </div>
-            <h3 class="proj-title">SPOTIFYMINE</h3>
-            <p class="proj-desc">Personal ad-free Spotify web music experience. High-fidelity audio streaming, tailored playlists, background playback, and sleek controls.</p>
-            <div class="proj-tags">
-              <span class="proj-tag">MUSIC PLAYER</span>
-              <span class="proj-tag">AI STUDIO</span>
-              <span class="proj-tag">AD-FREE</span>
-              <span class="proj-tag">JAVASCRIPT</span>
-            </div>
-            <div class="proj-buttons">
-              <a href="https://spotifymine.ai.studio" target="_blank" rel="noopener noreferrer" class="proj-btn accent-btn">
-                <span>LAUNCH SPOTIFYMINE</span>
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
-              </a>
-              <a href="https://github.com/jaatayushh/spotifymine" target="_blank" rel="noopener noreferrer" class="proj-btn code-btn">
+              <a href="https://github.com/jaatayushh/ayushflix" target="_blank" rel="noopener noreferrer" class="proj-btn code-btn">
                 <span>VIEW REPO</span>
                 <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
               </a>
+              <a href="https://github.com/jaatayushh/ayushflix/stargazers" target="_blank" rel="noopener noreferrer" class="proj-btn star-btn" title="Repo Stars">
+                <span>★ 8</span>
+              </a>
             </div>
           </div>
 
-          <!-- Card 3: AYUSHTUBE (Palette: Cyan) -->
+          <!-- Card 2: AYUSHMUZIC -->
+          <div class="proj-card palette-yellow">
+            <div class="proj-card-top">
+              <div class="proj-index">// REPO_02 &bull; KOTLIN</div>
+              <span class="proj-pill online">&bull; GITHUB SYNC</span>
+            </div>
+            <h3 class="proj-title">AYUSHMUZIC</h3>
+            <p class="proj-desc">A modern open source multiplatform music player for Android, Windows, macOS, and Linux built with Kotlin Compose.</p>
+            <div class="proj-tags">
+              <span class="proj-tag">KOTLIN</span>
+              <span class="proj-tag">★ 4 STARS</span>
+              <span class="proj-tag">⑂ 0 FORKS</span>
+              <span class="proj-tag">SYNCED: OCT 7, 2026</span>
+            </div>
+            <div class="proj-buttons">
+              <a href="https://github.com/jaatayushh/ayushmuzic" target="_blank" rel="noopener noreferrer" class="proj-btn code-btn" style="flex: 1;">
+                <span>VIEW REPO</span>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
+              </a>
+              <a href="https://github.com/jaatayushh/ayushmuzic/stargazers" target="_blank" rel="noopener noreferrer" class="proj-btn star-btn" title="Repo Stars">
+                <span>★ 4</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Card 3: AYUSHTUBE -->
           <div class="proj-card palette-cyan">
             <div class="proj-card-top">
-              <div class="proj-index">// BUILD_03 &bull; UTILITY</div>
-              <span class="proj-pill">● ON RENDER</span>
+              <div class="proj-index">// REPO_03 &bull; PYTHON</div>
+              <span class="proj-pill online">&bull; GITHUB SYNC</span>
             </div>
             <h3 class="proj-title">AYUSHTUBE</h3>
-            <p class="proj-desc">High-speed YouTube media downloader and stream extractor deployed on Render. Download any video or audio stream offline instantly.</p>
+            <p class="proj-desc">YouTube and Instagram media downloader deployed on Render. Completely ad free and fast stream extraction.</p>
             <div class="proj-tags">
-              <span class="proj-tag">RENDER CLOUD</span>
-              <span class="proj-tag">PYTHON / YT-DLP</span>
-              <span class="proj-tag">FAST STREAM</span>
-              <span class="proj-tag">MEDIA DOWNLOAD</span>
+              <span class="proj-tag">PYTHON</span>
+              <span class="proj-tag">★ 0 STARS</span>
+              <span class="proj-tag">⑂ 0 FORKS</span>
+              <span class="proj-tag">SYNCED: OCT 15, 2026</span>
             </div>
             <div class="proj-buttons">
               <a href="https://ayushtube.onrender.com" target="_blank" rel="noopener noreferrer" class="proj-btn accent-btn">
-                <span>LAUNCH AYUSHTUBE</span>
+                <span>LAUNCH APP</span>
                 <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
               </a>
               <a href="https://github.com/jaatayushh/ayushtube" target="_blank" rel="noopener noreferrer" class="proj-btn code-btn">
                 <span>VIEW REPO</span>
                 <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
               </a>
+              <a href="https://github.com/jaatayushh/ayushtube/stargazers" target="_blank" rel="noopener noreferrer" class="proj-btn star-btn" title="Repo Stars">
+                <span>★ 0</span>
+              </a>
             </div>
           </div>
 
-          <!-- Card 4: GITHUB FORWARD (Palette: Yellow) -->
-          <div class="proj-card palette-yellow">
+          <!-- Card 4: JAATAYUSHH.GITHUB.IO -->
+          <div class="proj-card palette-green">
             <div class="proj-card-top">
-              <div class="proj-index">// CORE MATRIX &bull; ALL REPOS</div>
-              <span class="proj-pill">● @JAATAYUSHH</span>
+              <div class="proj-index">// REPO_04 &bull; HTML</div>
+              <span class="proj-pill online">&bull; GITHUB SYNC</span>
             </div>
-            <h3 class="proj-title">GITHUB MATRIX</h3>
-            <p class="proj-desc">Forwarding to central codebase archive. Explore all source repositories, experiments, scripts, and contributions by @jaatayushh.</p>
+            <h3 class="proj-title">JAATAYUSHH.GITHUB.IO</h3>
+            <p class="proj-desc">Ayush Gulia official interactive cyberpunk profile and portfolio web terminal deployed live on GitHub Pages.</p>
             <div class="proj-tags">
-              <span class="proj-tag">ALL REPOSITORIES</span>
-              <span class="proj-tag">OPEN SOURCE</span>
-              <span class="proj-tag">CONTRIBUTIONS</span>
-              <span class="proj-tag">ACTIVE CODE</span>
+              <span class="proj-tag">HTML</span>
+              <span class="proj-tag">★ 0 STARS</span>
+              <span class="proj-tag">⑂ 0 FORKS</span>
+              <span class="proj-tag">SYNCED: OCT 17, 2026</span>
             </div>
             <div class="proj-buttons">
-              <a href="https://github.com/jaatayushh" target="_blank" rel="noopener noreferrer" class="proj-btn accent-btn">
-                <span>VISIT GITHUB PROFILE</span>
+              <a href="https://jaatayushh.github.io" target="_blank" rel="noopener noreferrer" class="proj-btn accent-btn">
+                <span>LAUNCH APP</span>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+              </a>
+              <a href="https://github.com/jaatayushh/jaatayushh.github.io" target="_blank" rel="noopener noreferrer" class="proj-btn code-btn">
+                <span>VIEW REPO</span>
                 <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
+              </a>
+              <a href="https://github.com/jaatayushh/jaatayushh.github.io/stargazers" target="_blank" rel="noopener noreferrer" class="proj-btn star-btn" title="Repo Stars">
+                <span>★ 0</span>
               </a>
             </div>
           </div>
 
         </div>
 
-        <div class="yellow-ticker mt-8" id="ticker-8"><div class="ticker-content">OPEN SOURCE ✦ CODE CRAFT ✦ GITHUB @JAATAYUSHH ✦ COMMITS &amp; BUILDS ✦ CONSTANT INNOVATION ✦ OPEN SOURCE ✦</div></div>
+        <div class="yellow-ticker mt-8" id="ticker-6"><div class="ticker-content">OPEN SOURCE ✦ CODE CRAFT ✦ GITHUB @JAATAYUSHH ✦ COMMITS &amp; BUILDS ✦ CONSTANT INNOVATION ✦ OPEN SOURCE ✦</div></div>
 
         <div class="learn-text mt-10" style="text-align: center; margin-bottom: 2rem;">NEVER STOP LEARNING. NEVER STOP <span class="y-txt">GROWING.</span></div>
       </div>
     </section>
 
-    <!-- Page 9 - Contact -->
-    <section class="page" id="page-9">
+    <!-- Page 7 - Contact -->
+    <section class="page" id="page-7">
       <div class="container pb-for-nav pt-8 pb-16">
         <h1 class="header-grad-yc" style="font-size: 50px;">GET IN TOUCH</h1>
         <div class="sub-mono-yi mb-10">// DIRECT COMMS LINE</div>
@@ -1688,11 +1645,13 @@ window.initPages = function() {
     setTimeout(printNextLine, 100);
   }
 
-  function animatePageContents(pageElement, pageIndex) {
+  function animatePageContents(pageElement) {
+    if (!pageElement) return;
+
     // Skills load animation
-    if (pageIndex === 1) {
+    const fills = pageElement.querySelectorAll('.sk-fill');
+    if (fills.length > 0) {
       setTimeout(() => {
-        const fills = pageElement.querySelectorAll('.sk-fill');
         fills.forEach((fill, index) => {
           setTimeout(() => {
             fill.style.width = fill.getAttribute('data-w');
@@ -1701,103 +1660,165 @@ window.initPages = function() {
       }, 300);
     } else {
       // Reset skills if we navigate away so they re-animate
-      const fills = document.querySelectorAll('.sk-fill');
-      fills.forEach(f => { f.style.width = '0'; });
+      const allFills = document.querySelectorAll('.sk-fill');
+      allFills.forEach(f => { f.style.width = '0'; });
     }
 
     // Dossier fields entry animation
-    if (pageIndex === 0) {
-      const dFields = pageElement.querySelectorAll('.d-field');
-      if (dFields.length > 0) {
-        gsap.fromTo(dFields,
-          {
-            opacity: 0,
-            y: 20
-          },
-          {
-            opacity: 1,
-            y: 0,
-            duration: 0.5,
-            stagger: 0.1,
-            ease: "power2.out",
-            delay: 0.4 // wait for slide transition to settle mostly
-          }
-        );
-      }
+    const dFields = pageElement.querySelectorAll('.d-field');
+    if (dFields.length > 0) {
+      gsap.fromTo(dFields,
+        {
+          opacity: 0,
+          y: 20
+        },
+        {
+          opacity: 1,
+          y: 0,
+          duration: 0.5,
+          stagger: 0.1,
+          ease: "power2.out",
+          delay: 0.4 // wait for slide transition to settle mostly
+        }
+      );
     }
 
     // Projects cards entrance animation
-    if (pageIndex === 7) {
-      const pCards = pageElement.querySelectorAll('.proj-card');
-      if (pCards.length > 0) {
-        gsap.fromTo(pCards,
-          { opacity: 0, y: 25 },
-          { opacity: 1, y: 0, duration: 0.5, stagger: 0.1, ease: "power2.out", delay: 0.3 }
-        );
-      }
+    const pCards = pageElement.querySelectorAll('.proj-card');
+    if (pCards.length > 0) {
+      gsap.fromTo(pCards,
+        { opacity: 0, y: 25 },
+        { opacity: 1, y: 0, duration: 0.5, stagger: 0.1, ease: "power2.out", delay: 0.3 }
+      );
     }
   }
 
   // Live fetch from GitHub to keep repos synced and update stats
   function syncGitHubRepos() {
     const username = 'jaatayushh';
-    fetch(`https://api.github.com/users/${username}/repos?sort=updated&per_page=100`)
+
+    // 1. Sync User Profile Info
+    fetch(`https://api.github.com/users/${username}`)
+      .then(res => res.ok ? res.json() : null)
+      .then(user => {
+        if (!user) return;
+        const avatarEl = document.getElementById('gh-avatar');
+        if (avatarEl && user.avatar_url) avatarEl.src = user.avatar_url;
+        
+        const nameEl = document.getElementById('gh-user-name');
+        if (nameEl && user.name) nameEl.textContent = user.name.toUpperCase();
+        
+        const bioEl = document.getElementById('gh-user-bio');
+        if (bioEl && user.bio) {
+          bioEl.textContent = user.bio.replace(/—|–/g, ', ').replace(/ - /g, ', ');
+        }
+        
+        const repoCountEl = document.getElementById('gh-repo-count');
+        if (repoCountEl && user.public_repos !== undefined) {
+          repoCountEl.textContent = user.public_repos;
+        }
+
+        const followersEl = document.getElementById('gh-followers-count');
+        if (followersEl && user.followers !== undefined) {
+          followersEl.textContent = user.followers;
+        }
+      })
+      .catch(err => console.log('GitHub user profile sync notice', err));
+
+    // 2. Sync All Public Repositories Real-Time
+    fetch(`https://api.github.com/users/${username}/repos?sort=pushed&per_page=100`)
       .then(res => {
         if (!res.ok) throw new Error('GitHub API response not ok');
         return res.json();
       })
       .then(repos => {
-        if (!Array.isArray(repos)) return;
+        if (!Array.isArray(repos) || repos.length === 0) return;
+        
+        // Compute total stars across repos
+        const totalStars = repos.reduce((sum, r) => sum + (r.stargazers_count || 0), 0);
+        const starsEl = document.getElementById('gh-total-stars');
+        if (starsEl) starsEl.textContent = totalStars;
+
         const countEl = document.getElementById('gh-repo-count');
         if (countEl) countEl.textContent = repos.length;
         
         const container = document.getElementById('github-projects-container');
         if (!container) return;
 
-        const renderedNames = new Set(
-          Array.from(container.querySelectorAll('.proj-title')).map(el => el.textContent.trim().toLowerCase())
-        );
+        // Custom known URLs / live deployments for repos
+        const knownHomepages = {
+          'ayushflix': 'https://jaatayushh.onrender.com/flix',
+          'ayushtube': 'https://ayushtube.onrender.com',
+          'jaatayushh.github.io': 'https://jaatayushh.github.io'
+        };
 
-        repos.forEach(repo => {
+        const palettes = ['palette-red', 'palette-yellow', 'palette-cyan', 'palette-green', 'palette-purple'];
+
+        // Clean and render all repos
+        container.innerHTML = '';
+
+        repos.forEach((repo, idx) => {
           if (repo.name.toLowerCase().includes('birthday')) return;
-          if (!renderedNames.has(repo.name.toLowerCase())) {
-            const card = document.createElement('div');
-            card.className = 'proj-card';
-            
-            const liveBtn = repo.homepage ? `
-              <a href="${repo.homepage}" target="_blank" rel="noopener noreferrer" class="proj-btn live-btn">
-                <span>LIVE DEMO</span>
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
-              </a>
-            ` : '';
-            
-            card.innerHTML = `
-              <div class="proj-card-top">
-                <div class="proj-index">// REPO_${String(renderedNames.size + 1).padStart(2, '0')}</div>
-                <span class="proj-pill online">● GITHUB SYNC</span>
-              </div>
-              <h3 class="proj-title">${repo.name.toUpperCase()}</h3>
-              <p class="proj-desc">${repo.description || 'Public GitHub repository by @jaatayushh.'}</p>
-              <div class="proj-tags">
-                ${repo.language ? `<span class="proj-tag">${repo.language.toUpperCase()}</span>` : ''}
-                <span class="proj-tag">★ ${repo.stargazers_count || 0}</span>
-                <span class="proj-tag">FORKS: ${repo.forks_count || 0}</span>
-              </div>
-              <div class="proj-buttons">
-                ${liveBtn}
-                <a href="${repo.html_url}" target="_blank" rel="noopener noreferrer" class="proj-btn code-btn" style="${repo.homepage ? '' : 'flex: 1;'}">
-                  <span>VIEW REPO</span>
-                  <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
-                </a>
-              </div>
-            `;
-            container.appendChild(card);
-            renderedNames.add(repo.name.toLowerCase());
+          const card = document.createElement('div');
+          const paletteClass = palettes[idx % palettes.length];
+          card.className = `proj-card ${paletteClass}`;
+
+          // Format clean title without hyphens
+          const cleanTitle = repo.name.toUpperCase().replace(/-/g, ' ');
+
+          // Format clean description without hyphens
+          let cleanDesc = repo.description || 'Public GitHub repository by @jaatayushh.';
+          cleanDesc = cleanDesc.replace(/—|–/g, ', ').replace(/ - /g, ', ');
+
+          // Determine live URL if any
+          let liveUrl = repo.homepage || knownHomepages[repo.name.toLowerCase()] || '';
+          if (liveUrl && !liveUrl.startsWith('http')) {
+            liveUrl = 'https://' + liveUrl;
           }
+
+          const liveBtn = liveUrl ? `
+            <a href="${liveUrl}" target="_blank" rel="noopener noreferrer" class="proj-btn accent-btn">
+              <span>LAUNCH APP</span>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+            </a>
+          ` : '';
+
+          const langTag = repo.language ? `<span class="proj-tag">${repo.language.toUpperCase()}</span>` : '';
+          const starsTag = `<span class="proj-tag">★ ${repo.stargazers_count || 0} STARS</span>`;
+          const forksTag = `<span class="proj-tag">⑂ ${repo.forks_count || 0} FORKS</span>`;
+
+          const updatedDate = repo.pushed_at ? new Date(repo.pushed_at).toLocaleDateString(undefined, {month: 'short', day: 'numeric', year: 'numeric'}) : '';
+          const updatedTag = updatedDate ? `<span class="proj-tag">SYNCED: ${updatedDate.toUpperCase()}</span>` : '';
+
+          card.innerHTML = `
+            <div class="proj-card-top">
+              <div class="proj-index">// REPO_${String(idx + 1).padStart(2, '0')} &bull; ${repo.language ? repo.language.toUpperCase() : 'CODE'}</div>
+              <span class="proj-pill online">&bull; GITHUB SYNC</span>
+            </div>
+            <h3 class="proj-title">${cleanTitle}</h3>
+            <p class="proj-desc">${cleanDesc}</p>
+            <div class="proj-tags">
+              ${langTag}
+              ${starsTag}
+              ${forksTag}
+              ${updatedTag}
+            </div>
+            <div class="proj-buttons">
+              ${liveBtn}
+              <a href="${repo.html_url}" target="_blank" rel="noopener noreferrer" class="proj-btn code-btn" style="${liveUrl ? '' : 'flex: 1;'}">
+                <span>VIEW REPO</span>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
+              </a>
+              <a href="${repo.html_url}/stargazers" target="_blank" rel="noopener noreferrer" class="proj-btn star-btn" title="Repo Stars">
+                <span>★ ${repo.stargazers_count || 0}</span>
+              </a>
+            </div>
+          `;
+          container.appendChild(card);
         });
       })
       .catch(err => {
-        console.log('GitHub sync (offline or rate limited): using static build cache', err);
+        console.log('GitHub sync notice: using preloaded repository data', err);
       });
   }
 
@@ -1880,6 +1901,7 @@ window.initPages = function() {
   updateNav();
   animatePageContents(pages[0], 0);
   syncGitHubRepos();
+  setInterval(syncGitHubRepos, 60000);
 };
 
 </script>
@@ -2009,7 +2031,7 @@ document.addEventListener('DOMContentLoaded', () => {
             <span class="ctrl-yellow"></span>
             <span class="ctrl-green"></span>
           </div>
-          <span class="window-title">bash — ayush@gulia-system: ~</span>
+          <span class="window-title">bash: ayush@gulia-system ~</span>
         </div>
         <div id="boot-terminal-log"></div>
       </div>
